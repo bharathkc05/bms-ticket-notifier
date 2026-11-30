@@ -1,621 +1,533 @@
 {
   "shows": {
-    "ACKB|16660|20261126|MAJESTIC": {
-      "venue": "AMB Cinemas Kapali: Bengaluru",
-      "time": "05:55 PM",
-      "date": "20261126",
-      "cat": "MAJESTIC",
-      "price": "450.00",
+    "IMMO|69737|20261130|PRIME ROWS": {
+      "venue": "INOX: Megaplex Mall of Asia Bangalore",
+      "time": "08:45 AM",
+      "date": "20261130",
+      "cat": "PRIME ROWS",
+      "price": "200.00",
+      "status": "3"
+    },
+    "IMMO|69737|20261130|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Megaplex Mall of Asia Bangalore",
+      "time": "08:45 AM",
+      "date": "20261130",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "170.00",
+      "status": "3"
+    },
+    "IMMO|69737|20261130|CLASSIC ROWS": {
+      "venue": "INOX: Megaplex Mall of Asia Bangalore",
+      "time": "08:45 AM",
+      "date": "20261130",
+      "cat": "CLASSIC ROWS",
+      "price": "150.00",
+      "status": "3"
+    },
+    "IMMO|69738|20261130|PRIME ROWS": {
+      "venue": "INOX: Megaplex Mall of Asia Bangalore",
+      "time": "12:45 PM",
+      "date": "20261130",
+      "cat": "PRIME ROWS",
+      "price": "240.00",
       "status": "2"
     },
-    "ACKB|16660|20261126|GRAND": {
+    "IMMO|69738|20261130|CLASSIC PLUS ROWS": {
+      "venue": "INOX: Megaplex Mall of Asia Bangalore",
+      "time": "12:45 PM",
+      "date": "20261130",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "190.00",
+      "status": "3"
+    },
+    "IMMO|69738|20261130|CLASSIC ROWS": {
+      "venue": "INOX: Megaplex Mall of Asia Bangalore",
+      "time": "12:45 PM",
+      "date": "20261130",
+      "cat": "CLASSIC ROWS",
+      "price": "170.00",
+      "status": "3"
+    },
+    "ACKB|16892|20261130|MAJESTIC": {
       "venue": "AMB Cinemas Kapali: Bengaluru",
-      "time": "05:55 PM",
-      "date": "20261126",
+      "time": "02:25 PM",
+      "date": "20261130",
+      "cat": "MAJESTIC",
+      "price": "450.00",
+      "status": "3"
+    },
+    "ACKB|16892|20261130|GRAND": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "02:25 PM",
+      "date": "20261130",
       "cat": "GRAND",
       "price": "300.00",
       "status": "3"
     },
-    "ACKB|16660|20261126|CLASSIC": {
+    "ACKB|16892|20261130|CLASSIC": {
       "venue": "AMB Cinemas Kapali: Bengaluru",
-      "time": "05:55 PM",
-      "date": "20261126",
+      "time": "02:25 PM",
+      "date": "20261130",
       "cat": "CLASSIC",
       "price": "200.00",
       "status": "3"
     },
-    "PVER|63296|20261126|GOLD PRIME": {
-      "venue": "PVR: Vega City, Bannerghatta Road",
-      "time": "08:30 AM",
-      "date": "20261126",
-      "cat": "GOLD PRIME",
-      "price": "660.00",
-      "status": "1"
+    "ACKB|16889|20261130|MAJESTIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "06:25 PM",
+      "date": "20261130",
+      "cat": "MAJESTIC",
+      "price": "450.00",
+      "status": "2"
     },
-    "PVER|63296|20261126|GOLD": {
-      "venue": "PVR: Vega City, Bannerghatta Road",
-      "time": "08:30 AM",
-      "date": "20261126",
-      "cat": "GOLD",
-      "price": "560.00",
+    "ACKB|16889|20261130|GRAND": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "06:25 PM",
+      "date": "20261130",
+      "cat": "GRAND",
+      "price": "300.00",
       "status": "3"
     },
-    "CLGM|13568|20261126|NORMAL": {
+    "ACKB|16889|20261130|CLASSIC": {
+      "venue": "AMB Cinemas Kapali: Bengaluru",
+      "time": "06:25 PM",
+      "date": "20261130",
+      "cat": "CLASSIC",
+      "price": "200.00",
+      "status": "3"
+    },
+    "CLGM|13756|20261130|NORMAL": {
       "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "10:25 AM",
-      "date": "20261126",
+      "time": "03:35 PM",
+      "date": "20261130",
       "cat": "NORMAL",
-      "price": "170.00",
+      "price": "200.00",
       "status": "3"
     },
-    "CLGM|13568|20261126|EXECUTIVE": {
+    "CLGM|13756|20261130|EXECUTIVE": {
       "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "10:25 AM",
-      "date": "20261126",
+      "time": "03:35 PM",
+      "date": "20261130",
       "cat": "EXECUTIVE",
-      "price": "210.00",
+      "price": "240.00",
       "status": "3"
     },
-    "CLGM|13568|20261126|PREMIUM": {
+    "CLGM|13756|20261130|PREMIUM": {
       "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "10:25 AM",
-      "date": "20261126",
+      "time": "03:35 PM",
+      "date": "20261130",
       "cat": "PREMIUM",
-      "price": "230.00",
+      "price": "260.00",
       "status": "3"
     },
-    "CLGM|13568|20261126|PREMIUM XL": {
+    "CLGM|13756|20261130|PREMIUM XL": {
       "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "10:25 AM",
-      "date": "20261126",
+      "time": "03:35 PM",
+      "date": "20261130",
       "cat": "PREMIUM XL",
+      "price": "300.00",
+      "status": "3"
+    },
+    "CLGM|13756|20261130|PREMIUM PLUS": {
+      "venue": "Cinepolis: Lulu Mall, Bengaluru",
+      "time": "03:35 PM",
+      "date": "20261130",
+      "cat": "PREMIUM PLUS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "CLGM|13757|20261130|NORMAL": {
+      "venue": "Cinepolis: Lulu Mall, Bengaluru",
+      "time": "10:30 PM",
+      "date": "20261130",
+      "cat": "NORMAL",
+      "price": "220.00",
+      "status": "3"
+    },
+    "CLGM|13757|20261130|EXECUTIVE": {
+      "venue": "Cinepolis: Lulu Mall, Bengaluru",
+      "time": "10:30 PM",
+      "date": "20261130",
+      "cat": "EXECUTIVE",
+      "price": "260.00",
+      "status": "3"
+    },
+    "CLGM|13757|20261130|PREMIUM": {
+      "venue": "Cinepolis: Lulu Mall, Bengaluru",
+      "time": "10:30 PM",
+      "date": "20261130",
+      "cat": "PREMIUM",
+      "price": "280.00",
+      "status": "3"
+    },
+    "CLGM|13757|20261130|PREMIUM XL": {
+      "venue": "Cinepolis: Lulu Mall, Bengaluru",
+      "time": "10:30 PM",
+      "date": "20261130",
+      "cat": "PREMIUM XL",
+      "price": "320.00",
+      "status": "3"
+    },
+    "CLGM|13757|20261130|PREMIUM PLUS": {
+      "venue": "Cinepolis: Lulu Mall, Bengaluru",
+      "time": "10:30 PM",
+      "date": "20261130",
+      "cat": "PREMIUM PLUS",
+      "price": "300.00",
+      "status": "3"
+    },
+    "PVFF|59302|20261130|GOLD PRIME": {
+      "venue": "PVR: Nexus (Formerly Forum), Koramangala",
+      "time": "10:45 AM",
+      "date": "20261130",
+      "cat": "GOLD PRIME",
+      "price": "1200.00",
+      "status": "2"
+    },
+    "PVFF|59302|20261130|GOLD": {
+      "venue": "PVR: Nexus (Formerly Forum), Koramangala",
+      "time": "10:45 AM",
+      "date": "20261130",
+      "cat": "GOLD",
+      "price": "1000.00",
+      "status": "3"
+    },
+    "PVFF|59450|20261130|RECLINER ROWS": {
+      "venue": "PVR: Nexus (Formerly Forum), Koramangala",
+      "time": "11:00 AM",
+      "date": "20261130",
+      "cat": "RECLINER ROWS",
+      "price": "550.00",
+      "status": "3"
+    },
+    "PVFF|59450|20261130|PRIME ROWS": {
+      "venue": "PVR: Nexus (Formerly Forum), Koramangala",
+      "time": "11:00 AM",
+      "date": "20261130",
+      "cat": "PRIME ROWS",
+      "price": "320.00",
+      "status": "3"
+    },
+    "PVFF|59450|20261130|CLASSIC PLUS ROWS": {
+      "venue": "PVR: Nexus (Formerly Forum), Koramangala",
+      "time": "11:00 AM",
+      "date": "20261130",
+      "cat": "CLASSIC PLUS ROWS",
       "price": "270.00",
       "status": "3"
     },
-    "CLGM|13568|20261126|PREMIUM PLUS": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "10:25 AM",
-      "date": "20261126",
-      "cat": "PREMIUM PLUS",
+    "PVFF|59450|20261130|CLASSIC ROWS": {
+      "venue": "PVR: Nexus (Formerly Forum), Koramangala",
+      "time": "11:00 AM",
+      "date": "20261130",
+      "cat": "CLASSIC ROWS",
       "price": "250.00",
       "status": "3"
     },
-    "CLGM|13569|20261126|NORMAL": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "02:20 PM",
-      "date": "20261126",
-      "cat": "NORMAL",
-      "price": "210.00",
+    "PVFF|59454|20261130|RECLINER ROWS": {
+      "venue": "PVR: Nexus (Formerly Forum), Koramangala",
+      "time": "10:20 PM",
+      "date": "20261130",
+      "cat": "RECLINER ROWS",
+      "price": "650.00",
       "status": "3"
     },
-    "CLGM|13569|20261126|EXECUTIVE": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "02:20 PM",
-      "date": "20261126",
-      "cat": "EXECUTIVE",
-      "price": "260.00",
-      "status": "3"
-    },
-    "CLGM|13569|20261126|PREMIUM": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "02:20 PM",
-      "date": "20261126",
-      "cat": "PREMIUM",
-      "price": "290.00",
-      "status": "3"
-    },
-    "CLGM|13569|20261126|PREMIUM XL": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "02:20 PM",
-      "date": "20261126",
-      "cat": "PREMIUM XL",
+    "PVFF|59454|20261130|PRIME ROWS": {
+      "venue": "PVR: Nexus (Formerly Forum), Koramangala",
+      "time": "10:20 PM",
+      "date": "20261130",
+      "cat": "PRIME ROWS",
       "price": "340.00",
       "status": "3"
     },
-    "CLGM|13569|20261126|PREMIUM PLUS": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "02:20 PM",
-      "date": "20261126",
-      "cat": "PREMIUM PLUS",
-      "price": "320.00",
+    "PVFF|59454|20261130|CLASSIC PLUS ROWS": {
+      "venue": "PVR: Nexus (Formerly Forum), Koramangala",
+      "time": "10:20 PM",
+      "date": "20261130",
+      "cat": "CLASSIC PLUS ROWS",
+      "price": "300.00",
       "status": "3"
     },
-    "CLGM|13553|20261126|NORMAL": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "06:40 PM",
-      "date": "20261126",
+    "PVFF|59454|20261130|CLASSIC ROWS": {
+      "venue": "PVR: Nexus (Formerly Forum), Koramangala",
+      "time": "10:20 PM",
+      "date": "20261130",
+      "cat": "CLASSIC ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "GPGM|109947|20261130|GOLD": {
+      "venue": "Gopalan Grand Mall: Old Madras Road",
+      "time": "01:40 PM",
+      "date": "20261130",
+      "cat": "GOLD",
+      "price": "260.00",
+      "status": "3"
+    },
+    "CPJR|11462|20261130|NORMAL": {
+      "venue": "Cinepolis: SJR (Central Mall) Arekere, Bannergatta",
+      "time": "06:45 PM",
+      "date": "20261130",
       "cat": "NORMAL",
+      "price": "200.00",
+      "status": "3"
+    },
+    "CPJR|11462|20261130|EXECUTIVE": {
+      "venue": "Cinepolis: SJR (Central Mall) Arekere, Bannergatta",
+      "time": "06:45 PM",
+      "date": "20261130",
+      "cat": "EXECUTIVE",
       "price": "230.00",
       "status": "3"
     },
-    "CLGM|13553|20261126|EXECUTIVE": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "06:40 PM",
-      "date": "20261126",
-      "cat": "EXECUTIVE",
-      "price": "280.00",
-      "status": "3"
-    },
-    "CLGM|13553|20261126|PREMIUM": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "06:40 PM",
-      "date": "20261126",
+    "CPJR|11462|20261130|PREMIUM": {
+      "venue": "Cinepolis: SJR (Central Mall) Arekere, Bannergatta",
+      "time": "06:45 PM",
+      "date": "20261130",
       "cat": "PREMIUM",
-      "price": "310.00",
-      "status": "3"
-    },
-    "CLGM|13553|20261126|PREMIUM PLUS": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "06:40 PM",
-      "date": "20261126",
-      "cat": "PREMIUM PLUS",
-      "price": "340.00",
-      "status": "2"
-    },
-    "CLGM|13571|20261126|NORMAL": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "10:05 PM",
-      "date": "20261126",
-      "cat": "NORMAL",
-      "price": "210.00",
-      "status": "3"
-    },
-    "CLGM|13571|20261126|EXECUTIVE": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "10:05 PM",
-      "date": "20261126",
-      "cat": "EXECUTIVE",
-      "price": "260.00",
-      "status": "3"
-    },
-    "CLGM|13571|20261126|PREMIUM": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "10:05 PM",
-      "date": "20261126",
-      "cat": "PREMIUM",
-      "price": "290.00",
-      "status": "3"
-    },
-    "CLGM|13571|20261126|PREMIUM XL": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "10:05 PM",
-      "date": "20261126",
-      "cat": "PREMIUM XL",
-      "price": "340.00",
-      "status": "3"
-    },
-    "CLGM|13571|20261126|PREMIUM PLUS": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "10:05 PM",
-      "date": "20261126",
-      "cat": "PREMIUM PLUS",
-      "price": "320.00",
-      "status": "3"
-    },
-    "PVWW|45205|20261126|GOLD PRIME": {
-      "venue": "PVR: VR Bengaluru, Whitefield Road",
-      "time": "12:15 PM",
-      "date": "20261126",
-      "cat": "GOLD PRIME",
-      "price": "640.00",
-      "status": "1"
-    },
-    "PVWW|45205|20261126|GOLD": {
-      "venue": "PVR: VR Bengaluru, Whitefield Road",
-      "time": "12:15 PM",
-      "date": "20261126",
-      "cat": "GOLD",
-      "price": "540.00",
-      "status": "3"
-    },
-    "CNRM|11894|20261126|NORMAL": {
-      "venue": "Cinepolis: Royal Meenakshi Mall",
-      "time": "10:10 PM",
-      "date": "20261126",
-      "cat": "NORMAL",
-      "price": "260.00",
-      "status": "3"
-    },
-    "CNRM|11894|20261126|EXECUTIVE": {
-      "venue": "Cinepolis: Royal Meenakshi Mall",
-      "time": "10:10 PM",
-      "date": "20261126",
-      "cat": "EXECUTIVE",
       "price": "300.00",
       "status": "3"
     },
-    "CNRM|11894|20261126|PREMIUM": {
-      "venue": "Cinepolis: Royal Meenakshi Mall",
-      "time": "10:10 PM",
-      "date": "20261126",
-      "cat": "PREMIUM",
-      "price": "340.00",
-      "status": "2"
-    },
-    "CNRM|11894|20261126|RECLINER": {
-      "venue": "Cinepolis: Royal Meenakshi Mall",
-      "time": "10:10 PM",
-      "date": "20261126",
+    "CPJR|11462|20261130|RECLINER": {
+      "venue": "Cinepolis: SJR (Central Mall) Arekere, Bannergatta",
+      "time": "06:45 PM",
+      "date": "20261130",
       "cat": "RECLINER",
-      "price": "800.00",
+      "price": "600.00",
       "status": "3"
     },
-    "GPGM|109854|20261126|SOFA": {
-      "venue": "Gopalan Grand Mall: Old Madras Road",
-      "time": "12:05 PM",
-      "date": "20261126",
-      "cat": "SOFA",
-      "price": "350.00",
+    "CPJR|11487|20261130|NORMAL": {
+      "venue": "Cinepolis: SJR (Central Mall) Arekere, Bannergatta",
+      "time": "10:30 PM",
+      "date": "20261130",
+      "cat": "NORMAL",
+      "price": "200.00",
       "status": "3"
     },
-    "GPGM|109854|20261126|GOLD": {
-      "venue": "Gopalan Grand Mall: Old Madras Road",
-      "time": "12:05 PM",
-      "date": "20261126",
+    "CPJR|11487|20261130|EXECUTIVE": {
+      "venue": "Cinepolis: SJR (Central Mall) Arekere, Bannergatta",
+      "time": "10:30 PM",
+      "date": "20261130",
+      "cat": "EXECUTIVE",
+      "price": "230.00",
+      "status": "3"
+    },
+    "CPJR|11487|20261130|PREMIUM": {
+      "venue": "Cinepolis: SJR (Central Mall) Arekere, Bannergatta",
+      "time": "10:30 PM",
+      "date": "20261130",
+      "cat": "PREMIUM",
+      "price": "300.00",
+      "status": "3"
+    },
+    "CPJR|11487|20261130|RECLINER": {
+      "venue": "Cinepolis: SJR (Central Mall) Arekere, Bannergatta",
+      "time": "10:30 PM",
+      "date": "20261130",
+      "cat": "RECLINER",
+      "price": "600.00",
+      "status": "3"
+    },
+    "GPAM|94262|20261130|GOLD": {
+      "venue": "Gopalan Cinemas: Arcade Mall, Mysore Road",
+      "time": "09:10 AM",
+      "date": "20261130",
       "cat": "GOLD",
       "price": "250.00",
       "status": "3"
     },
-    "GPGM|109857|20261126|SOFA": {
-      "venue": "Gopalan Grand Mall: Old Madras Road",
-      "time": "10:15 PM",
-      "date": "20261126",
-      "cat": "SOFA",
-      "price": "340.00",
-      "status": "3"
-    },
-    "GPGM|109857|20261126|GOLD": {
-      "venue": "Gopalan Grand Mall: Old Madras Road",
-      "time": "10:15 PM",
-      "date": "20261126",
-      "cat": "GOLD",
-      "price": "280.00",
-      "status": "3"
-    },
-    "GPAM|94209|20261126|GOLD": {
+    "GPAM|94262|20261130|SOFA": {
       "venue": "Gopalan Cinemas: Arcade Mall, Mysore Road",
-      "time": "03:15 PM",
-      "date": "20261126",
-      "cat": "GOLD",
-      "price": "350.00",
-      "status": "3"
-    },
-    "GPAM|94209|20261126|SOFA": {
-      "venue": "Gopalan Cinemas: Arcade Mall, Mysore Road",
-      "time": "03:15 PM",
-      "date": "20261126",
+      "time": "09:10 AM",
+      "date": "20261130",
       "cat": "SOFA",
-      "price": "400.00",
+      "price": "300.00",
       "status": "3"
     },
-    "GPAM|94211|20261126|GOLD": {
+    "GPAM|94299|20261130|GOLD": {
       "venue": "Gopalan Cinemas: Arcade Mall, Mysore Road",
       "time": "10:00 PM",
-      "date": "20261126",
+      "date": "20261130",
       "cat": "GOLD",
       "price": "300.00",
       "status": "3"
     },
-    "GPAM|94211|20261126|SOFA": {
+    "GPAM|94299|20261130|SOFA": {
       "venue": "Gopalan Cinemas: Arcade Mall, Mysore Road",
       "time": "10:00 PM",
-      "date": "20261126",
+      "date": "20261130",
       "cat": "SOFA",
       "price": "350.00",
       "status": "3"
     },
-    "CPEB|12168|20261126|NORMAL": {
+    "CPEB|12322|20261130|NORMAL": {
       "venue": "Cinepolis: Binnypet Mall",
-      "time": "11:20 AM",
-      "date": "20261126",
-      "cat": "NORMAL",
-      "price": "105.00",
-      "status": "3"
-    },
-    "CPEB|12168|20261126|EXECUTIVE": {
-      "venue": "Cinepolis: Binnypet Mall",
-      "time": "11:20 AM",
-      "date": "20261126",
-      "cat": "EXECUTIVE",
-      "price": "130.00",
-      "status": "3"
-    },
-    "CPEB|12168|20261126|PREMIUM": {
-      "venue": "Cinepolis: Binnypet Mall",
-      "time": "11:20 AM",
-      "date": "20261126",
-      "cat": "PREMIUM",
-      "price": "160.00",
-      "status": "3"
-    },
-    "CPEB|12169|20261126|NORMAL": {
-      "venue": "Cinepolis: Binnypet Mall",
-      "time": "03:10 PM",
-      "date": "20261126",
+      "time": "02:15 PM",
+      "date": "20261130",
       "cat": "NORMAL",
       "price": "130.00",
       "status": "3"
     },
-    "CPEB|12169|20261126|EXECUTIVE": {
+    "CPEB|12322|20261130|EXECUTIVE": {
       "venue": "Cinepolis: Binnypet Mall",
-      "time": "03:10 PM",
-      "date": "20261126",
+      "time": "02:15 PM",
+      "date": "20261130",
       "cat": "EXECUTIVE",
       "price": "160.00",
       "status": "3"
     },
-    "CPEB|12169|20261126|PREMIUM": {
+    "CPEB|12322|20261130|PREMIUM": {
       "venue": "Cinepolis: Binnypet Mall",
-      "time": "03:10 PM",
-      "date": "20261126",
+      "time": "02:15 PM",
+      "date": "20261130",
       "cat": "PREMIUM",
       "price": "190.00",
       "status": "3"
     },
-    "CPEB|12171|20261126|NORMAL": {
-      "venue": "Cinepolis: Binnypet Mall",
-      "time": "10:10 PM",
-      "date": "20261126",
-      "cat": "NORMAL",
-      "price": "150.00",
-      "status": "3"
-    },
-    "CPEB|12171|20261126|EXECUTIVE": {
-      "venue": "Cinepolis: Binnypet Mall",
-      "time": "10:10 PM",
-      "date": "20261126",
-      "cat": "EXECUTIVE",
-      "price": "200.00",
-      "status": "3"
-    },
-    "CPEB|12171|20261126|PREMIUM": {
-      "venue": "Cinepolis: Binnypet Mall",
-      "time": "10:10 PM",
-      "date": "20261126",
-      "cat": "PREMIUM",
-      "price": "230.00",
-      "status": "3"
-    },
-    "KINO|43107|20261126|GOLD": {
-      "venue": "Kino Cinemas: Seegehalli Kadugodi, Bengaluru",
-      "time": "09:00 PM",
-      "date": "20261126",
-      "cat": "GOLD",
-      "price": "200.00",
-      "status": "3"
-    },
-    "KINO|43107|20261126|SILVER": {
-      "venue": "Kino Cinemas: Seegehalli Kadugodi, Bengaluru",
-      "time": "09:00 PM",
-      "date": "20261126",
-      "cat": "SILVER",
-      "price": "200.00",
-      "status": "3"
-    },
-    "PMMC|18337|20261126|SILVER": {
-      "venue": "Movietime Cinemas: YGR Signature Mall, RR Nagar",
-      "time": "06:50 PM",
-      "date": "20261126",
-      "cat": "SILVER",
-      "price": "250.00",
-      "status": "3"
-    },
-    "PMMC|18337|20261126|GOLD": {
-      "venue": "Movietime Cinemas: YGR Signature Mall, RR Nagar",
-      "time": "06:50 PM",
-      "date": "20261126",
-      "cat": "GOLD",
-      "price": "250.00",
-      "status": "3"
-    },
-    "PMMC|18337|20261126|RECLINER": {
-      "venue": "Movietime Cinemas: YGR Signature Mall, RR Nagar",
-      "time": "06:50 PM",
-      "date": "20261126",
-      "cat": "RECLINER",
-      "price": "350.00",
-      "status": "2"
-    },
-    "GPBR|97926|20261126|GOLD": {
+    "GPBR|98012|20261130|GOLD": {
       "venue": "Gopalan Cinemas: Bannerghatta Road",
-      "time": "10:00 AM",
-      "date": "20261126",
+      "time": "02:00 PM",
+      "date": "20261130",
       "cat": "GOLD",
-      "price": "200.00",
-      "status": "3"
-    },
-    "GPBR|97926|20261126|SOFA": {
-      "venue": "Gopalan Cinemas: Bannerghatta Road",
-      "time": "10:00 AM",
-      "date": "20261126",
-      "cat": "SOFA",
-      "price": "300.00",
-      "status": "3"
-    },
-    "GPBR|97929|20261126|GOLD": {
-      "venue": "Gopalan Cinemas: Bannerghatta Road",
-      "time": "09:15 PM",
-      "date": "20261126",
-      "cat": "GOLD",
-      "price": "300.00",
-      "status": "3"
-    },
-    "GPBR|97929|20261126|SOFA": {
-      "venue": "Gopalan Cinemas: Bannerghatta Road",
-      "time": "09:15 PM",
-      "date": "20261126",
-      "cat": "SOFA",
-      "price": "400.00",
-      "status": "2"
-    },
-    "SSNR|13367|20261126|GOLD RECLINER": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "06:30 PM",
-      "date": "20261126",
-      "cat": "GOLD RECLINER",
-      "price": "450.00",
-      "status": "3"
-    },
-    "SSNR|13367|20261126|GOLD": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "06:30 PM",
-      "date": "20261126",
-      "cat": "GOLD",
-      "price": "270.00",
-      "status": "3"
-    },
-    "SSNR|13367|20261126|SILVER": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "06:30 PM",
-      "date": "20261126",
-      "cat": "SILVER",
-      "price": "200.00",
-      "status": "3"
-    },
-    "SSNR|13367|20261126|LOUNGER": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "06:30 PM",
-      "date": "20261126",
-      "cat": "LOUNGER",
-      "price": "200.00",
-      "status": "3"
-    },
-    "INBJ|70854|20261126|PICTURE PERFECT": {
-      "venue": "INOX: Garuda Swagath Mall, Jayanagar",
-      "time": "10:30 PM",
-      "date": "20261126",
-      "cat": "PICTURE PERFECT",
-      "price": "270.00",
-      "status": "3"
-    },
-    "INBJ|70854|20261126|PRIME ROWS": {
-      "venue": "INOX: Garuda Swagath Mall, Jayanagar",
-      "time": "10:30 PM",
-      "date": "20261126",
-      "cat": "PRIME ROWS",
-      "price": "250.00",
-      "status": "3"
-    },
-    "INBJ|70854|20261126|CLASSIC PLUS ROWS": {
-      "venue": "INOX: Garuda Swagath Mall, Jayanagar",
-      "time": "10:30 PM",
-      "date": "20261126",
-      "cat": "CLASSIC PLUS ROWS",
       "price": "220.00",
       "status": "3"
     },
-    "INBJ|70854|20261126|CLASSIC ROWS": {
-      "venue": "INOX: Garuda Swagath Mall, Jayanagar",
-      "time": "10:30 PM",
-      "date": "20261126",
-      "cat": "CLASSIC ROWS",
-      "price": "200.00",
-      "status": "3"
+    "GPBR|98012|20261130|SOFA": {
+      "venue": "Gopalan Cinemas: Bannerghatta Road",
+      "time": "02:00 PM",
+      "date": "20261130",
+      "cat": "SOFA",
+      "price": "320.00",
+      "status": "2"
     },
-    "GPMY|70872|20261126|GOLD": {
-      "venue": "Gopalan Mall: Sirsi Circle",
-      "time": "12:15 PM",
-      "date": "20261126",
+    "GPBR|98003|20261130|GOLD": {
+      "venue": "Gopalan Cinemas: Bannerghatta Road",
+      "time": "09:30 PM",
+      "date": "20261130",
       "cat": "GOLD",
-      "price": "280.00",
+      "price": "250.00",
       "status": "3"
     },
-    "GPMY|70872|20261126|RECLINER": {
-      "venue": "Gopalan Mall: Sirsi Circle",
-      "time": "12:15 PM",
-      "date": "20261126",
-      "cat": "RECLINER",
-      "price": "500.00",
+    "GPBR|98003|20261130|SOFA": {
+      "venue": "Gopalan Cinemas: Bannerghatta Road",
+      "time": "09:30 PM",
+      "date": "20261130",
+      "cat": "SOFA",
+      "price": "350.00",
       "status": "3"
     },
-    "GPMY|70887|20261126|GOLD": {
+    "GPMY|70994|20261130|GOLD": {
       "venue": "Gopalan Mall: Sirsi Circle",
-      "time": "07:45 PM",
-      "date": "20261126",
+      "time": "10:00 AM",
+      "date": "20261130",
       "cat": "GOLD",
-      "price": "300.00",
+      "price": "220.00",
       "status": "3"
     },
-    "GPMY|70887|20261126|RECLINER": {
+    "GPMY|71017|20261130|GOLD": {
       "venue": "Gopalan Mall: Sirsi Circle",
-      "time": "07:45 PM",
-      "date": "20261126",
-      "cat": "RECLINER",
-      "price": "500.00",
-      "status": "3"
-    },
-    "GPSM|66156|20261126|Gold": {
-      "venue": "Gopalan Miniplex: Signature Mall, Old Madras Road",
-      "time": "01:45 PM",
-      "date": "20261126",
-      "cat": "Gold",
+      "time": "03:20 PM",
+      "date": "20261130",
+      "cat": "GOLD",
       "price": "270.00",
       "status": "3"
     },
-    "GPSM|66158|20261126|Gold": {
-      "venue": "Gopalan Miniplex: Signature Mall, Old Madras Road",
-      "time": "09:15 PM",
-      "date": "20261126",
-      "cat": "Gold",
-      "price": "240.00",
+    "GPMY|71017|20261130|RECLINER": {
+      "venue": "Gopalan Mall: Sirsi Circle",
+      "time": "03:20 PM",
+      "date": "20261130",
+      "cat": "RECLINER",
+      "price": "500.00",
       "status": "3"
     },
-    "NFGD|76654|20261126|VIP (1 FOR 2 ADMIT)": {
+    "SSNR|13385|20261130|GOLD RECLINER": {
+      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
+      "time": "06:45 PM",
+      "date": "20261130",
+      "cat": "GOLD RECLINER",
+      "price": "430.00",
+      "status": "3"
+    },
+    "SSNR|13385|20261130|GOLD": {
+      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
+      "time": "06:45 PM",
+      "date": "20261130",
+      "cat": "GOLD",
+      "price": "250.00",
+      "status": "3"
+    },
+    "SSNR|13385|20261130|SILVER": {
+      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
+      "time": "06:45 PM",
+      "date": "20261130",
+      "cat": "SILVER",
+      "price": "180.00",
+      "status": "3"
+    },
+    "SSNR|13385|20261130|LOUNGER": {
+      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
+      "time": "06:45 PM",
+      "date": "20261130",
+      "cat": "LOUNGER",
+      "price": "180.00",
+      "status": "3"
+    },
+    "CVLG|4880|20261130|VIP EXECUTIVE": {
+      "venue": "Cinepolis VIP: Lulu Mall, Bengaluru",
+      "time": "09:40 PM",
+      "date": "20261130",
+      "cat": "VIP EXECUTIVE",
+      "price": "550.00",
+      "status": "3"
+    },
+    "CVLG|4880|20261130|VIP PREMIUM": {
+      "venue": "Cinepolis VIP: Lulu Mall, Bengaluru",
+      "time": "09:40 PM",
+      "date": "20261130",
+      "cat": "VIP PREMIUM",
+      "price": "600.00",
+      "status": "3"
+    },
+    "NFGD|76744|20261130|VIP (1 FOR 2 ADMIT)": {
       "venue": "Newfangled Miniplex (TWIN SEATED): MG Road",
       "time": "11:15 AM",
-      "date": "20261126",
+      "date": "20261130",
       "cat": "VIP (1 FOR 2 ADMIT)",
       "price": "700.00",
       "status": "3"
     },
-    "NFGD|76649|20261126|VIP (1 FOR 2 ADMIT)": {
-      "venue": "Newfangled Miniplex (TWIN SEATED): MG Road",
-      "time": "12:00 PM",
-      "date": "20261126",
-      "cat": "VIP (1 FOR 2 ADMIT)",
-      "price": "700.00",
-      "status": "3"
-    },
-    "NFGD|76655|20261126|VIP (1 FOR 2 ADMIT)": {
+    "NFGD|76747|20261130|VIP (1 FOR 2 ADMIT)": {
       "venue": "Newfangled Miniplex (TWIN SEATED): MG Road",
       "time": "03:00 PM",
-      "date": "20261126",
+      "date": "20261130",
       "cat": "VIP (1 FOR 2 ADMIT)",
       "price": "800.00",
       "status": "3"
     },
-    "NFGD|76656|20261126|VIP (1 FOR 2 ADMIT)": {
+    "NFGD|76750|20261130|VIP (1 FOR 2 ADMIT)": {
       "venue": "Newfangled Miniplex (TWIN SEATED): MG Road",
       "time": "06:45 PM",
-      "date": "20261126",
+      "date": "20261130",
       "cat": "VIP (1 FOR 2 ADMIT)",
       "price": "800.00",
       "status": "3"
     },
-    "NFGD|76657|20261126|VIP (1 FOR 2 ADMIT)": {
+    "NFGD|76753|20261130|VIP (1 FOR 2 ADMIT)": {
       "venue": "Newfangled Miniplex (TWIN SEATED): MG Road",
       "time": "10:30 PM",
-      "date": "20261126",
+      "date": "20261130",
       "cat": "VIP (1 FOR 2 ADMIT)",
       "price": "800.00",
-      "status": "3"
-    },
-    "GPTB|24546|20261126|GOLD": {
-      "venue": "Galaxy Paradise (Miniplex): Begur Road",
-      "time": "05:30 PM",
-      "date": "20261126",
-      "cat": "GOLD",
-      "price": "150.00",
       "status": "3"
     }
   },
   "dates": {
-    "20261126": "BOOKABLE",
-    "20261127": "AVAILABLE",
-    "20261128": "AVAILABLE",
-    "20261129": "AVAILABLE",
-    "20261130": "NOT_OPEN",
-    "20261201": "NOT_OPEN",
-    "20261202": "NOT_OPEN"
+    "20261130": "BOOKABLE",
+    "20261201": "AVAILABLE",
+    "20261202": "AVAILABLE",
+    "20261203": "AVAILABLE",
+    "20261204": "NOT_OPEN",
+    "20261205": "NOT_OPEN",
+    "20261206": "NOT_OPEN"
   }
 }
