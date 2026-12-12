@@ -1,229 +1,133 @@
 {
   "shows": {
-    "ACKB|17224|20261207|MAJESTIC": {
-      "venue": "AMB Cinemas Kapali: Bengaluru",
-      "time": "12:00 PM",
-      "date": "20261207",
-      "cat": "MAJESTIC",
-      "price": "450.00",
+    "CEHR|33688|20261212|GOLD": {
+      "venue": "Cinephile HSR Layout: PNR Felicity Mall Haralur Rd",
+      "time": "06:50 PM",
+      "date": "20261212",
+      "cat": "GOLD",
+      "price": "250.00",
       "status": "2"
     },
-    "ACKB|17224|20261207|GRAND": {
-      "venue": "AMB Cinemas Kapali: Bengaluru",
-      "time": "12:00 PM",
-      "date": "20261207",
-      "cat": "GRAND",
-      "price": "300.00",
-      "status": "3"
-    },
-    "ACKB|17224|20261207|CLASSIC": {
-      "venue": "AMB Cinemas Kapali: Bengaluru",
-      "time": "12:00 PM",
-      "date": "20261207",
-      "cat": "CLASSIC",
-      "price": "200.00",
-      "status": "3"
-    },
-    "CFBS|20071|20261207|NORMAL": {
-      "venue": "Cinepolis: Nexus Shantiniketan, Bengaluru",
-      "time": "09:45 AM",
-      "date": "20261207",
-      "cat": "NORMAL",
-      "price": "105.00",
-      "status": "3"
-    },
-    "CFBS|20071|20261207|EXECUTIVE": {
-      "venue": "Cinepolis: Nexus Shantiniketan, Bengaluru",
-      "time": "09:45 AM",
-      "date": "20261207",
-      "cat": "EXECUTIVE",
-      "price": "160.00",
-      "status": "3"
-    },
-    "CFBS|20071|20261207|PREMIUM": {
-      "venue": "Cinepolis: Nexus Shantiniketan, Bengaluru",
-      "time": "09:45 AM",
-      "date": "20261207",
-      "cat": "PREMIUM",
-      "price": "200.00",
-      "status": "3"
-    },
-    "CFBS|20071|20261207|PREMIUM XL": {
-      "venue": "Cinepolis: Nexus Shantiniketan, Bengaluru",
-      "time": "09:45 AM",
-      "date": "20261207",
-      "cat": "PREMIUM XL",
-      "price": "240.00",
-      "status": "3"
-    },
-    "CFBS|20071|20261207|PREMIUM PLUS": {
-      "venue": "Cinepolis: Nexus Shantiniketan, Bengaluru",
-      "time": "09:45 AM",
-      "date": "20261207",
-      "cat": "PREMIUM PLUS",
-      "price": "220.00",
-      "status": "3"
-    },
-    "CFBS|20071|20261207|RECLINER": {
-      "venue": "Cinepolis: Nexus Shantiniketan, Bengaluru",
-      "time": "09:45 AM",
-      "date": "20261207",
-      "cat": "RECLINER",
-      "price": "360.00",
-      "status": "3"
-    },
-    "CEHR|33592|20261207|GOLD": {
-      "venue": "Cinephile HSR Layout: PNR Felicity Mall Haralur Rd",
-      "time": "11:40 AM",
-      "date": "20261207",
-      "cat": "GOLD",
-      "price": "200.00",
-      "status": "3"
-    },
-    "CEHR|33594|20261207|GOLD": {
-      "venue": "Cinephile HSR Layout: PNR Felicity Mall Haralur Rd",
-      "time": "06:05 PM",
-      "date": "20261207",
-      "cat": "GOLD",
-      "price": "236.00",
-      "status": "3"
-    },
-    "CLGM|14196|20261207|NORMAL": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "12:20 PM",
-      "date": "20261207",
-      "cat": "NORMAL",
-      "price": "200.00",
-      "status": "3"
-    },
-    "CLGM|14196|20261207|EXECUTIVE": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "12:20 PM",
-      "date": "20261207",
-      "cat": "EXECUTIVE",
-      "price": "240.00",
-      "status": "3"
-    },
-    "CLGM|14196|20261207|PREMIUM": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "12:20 PM",
-      "date": "20261207",
-      "cat": "PREMIUM",
-      "price": "260.00",
-      "status": "3"
-    },
-    "CLGM|14196|20261207|PREMIUM XL": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "12:20 PM",
-      "date": "20261207",
-      "cat": "PREMIUM XL",
-      "price": "300.00",
-      "status": "3"
-    },
-    "CLGM|14196|20261207|PREMIUM PLUS": {
-      "venue": "Cinepolis: Lulu Mall, Bengaluru",
-      "time": "12:20 PM",
-      "date": "20261207",
-      "cat": "PREMIUM PLUS",
-      "price": "280.00",
-      "status": "3"
-    },
-    "GPGM|110118|20261207|SOFA": {
+    "GPGM|110204|20261212|SOFA": {
       "venue": "Gopalan Grand Mall: Old Madras Road",
       "time": "03:45 PM",
-      "date": "20261207",
+      "date": "20261212",
       "cat": "SOFA",
-      "price": "340.00",
-      "status": "3"
+      "price": "400.00",
+      "status": "1"
     },
-    "GPGM|110118|20261207|GOLD": {
+    "GPGM|110204|20261212|GOLD": {
       "venue": "Gopalan Grand Mall: Old Madras Road",
       "time": "03:45 PM",
-      "date": "20261207",
+      "date": "20261212",
       "cat": "GOLD",
-      "price": "280.00",
+      "price": "350.00",
       "status": "3"
     },
-    "GPBR|98131|20261207|GOLD": {
+    "GPBR|98207|20261212|GOLD": {
       "venue": "Gopalan Cinemas: Bannerghatta Road",
-      "time": "01:00 PM",
-      "date": "20261207",
+      "time": "06:45 PM",
+      "date": "20261212",
       "cat": "GOLD",
-      "price": "199.00",
-      "status": "3"
-    },
-    "GPBR|98131|20261207|SOFA": {
-      "venue": "Gopalan Cinemas: Bannerghatta Road",
-      "time": "01:00 PM",
-      "date": "20261207",
-      "cat": "SOFA",
-      "price": "299.00",
+      "price": "250.00",
       "status": "2"
     },
-    "SSNR|13448|20261207|GOLD RECLINER": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "06:50 PM",
-      "date": "20261207",
-      "cat": "GOLD RECLINER",
-      "price": "430.00",
-      "status": "3"
+    "GPBR|98207|20261212|SOFA": {
+      "venue": "Gopalan Cinemas: Bannerghatta Road",
+      "time": "06:45 PM",
+      "date": "20261212",
+      "cat": "SOFA",
+      "price": "350.00",
+      "status": "1"
     },
-    "SSNR|13448|20261207|GOLD": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "06:50 PM",
-      "date": "20261207",
+    "GPBR|98222|20261212|GOLD": {
+      "venue": "Gopalan Cinemas: Bannerghatta Road",
+      "time": "10:15 PM",
+      "date": "20261212",
       "cat": "GOLD",
       "price": "250.00",
       "status": "3"
     },
-    "SSNR|13448|20261207|SILVER": {
+    "GPBR|98222|20261212|SOFA": {
+      "venue": "Gopalan Cinemas: Bannerghatta Road",
+      "time": "10:15 PM",
+      "date": "20261212",
+      "cat": "SOFA",
+      "price": "350.00",
+      "status": "1"
+    },
+    "SSNR|13460|20261212|GOLD RECLINER": {
       "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "06:50 PM",
-      "date": "20261207",
+      "time": "06:15 PM",
+      "date": "20261212",
+      "cat": "GOLD RECLINER",
+      "price": "450.00",
+      "status": "3"
+    },
+    "SSNR|13460|20261212|GOLD": {
+      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
+      "time": "06:15 PM",
+      "date": "20261212",
+      "cat": "GOLD",
+      "price": "270.00",
+      "status": "3"
+    },
+    "SSNR|13460|20261212|SILVER": {
+      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
+      "time": "06:15 PM",
+      "date": "20261212",
       "cat": "SILVER",
-      "price": "180.00",
+      "price": "200.00",
       "status": "3"
     },
-    "SSNR|13448|20261207|LOUNGER": {
+    "SSNR|13460|20261212|LOUNGER": {
       "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "06:50 PM",
-      "date": "20261207",
+      "time": "06:15 PM",
+      "date": "20261212",
       "cat": "LOUNGER",
-      "price": "180.00",
+      "price": "200.00",
       "status": "3"
     },
-    "CVLG|5035|20261207|VIP EXECUTIVE": {
-      "venue": "Cinepolis VIP: Lulu Mall, Bengaluru",
-      "time": "03:05 PM",
-      "date": "20261207",
-      "cat": "VIP EXECUTIVE",
-      "price": "750.00",
+    "SSNR|13461|20261212|GOLD RECLINER": {
+      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
+      "time": "10:00 PM",
+      "date": "20261212",
+      "cat": "GOLD RECLINER",
+      "price": "450.00",
       "status": "3"
     },
-    "CVLG|5035|20261207|VIP PREMIUM": {
-      "venue": "Cinepolis VIP: Lulu Mall, Bengaluru",
-      "time": "03:05 PM",
-      "date": "20261207",
-      "cat": "VIP PREMIUM",
-      "price": "850.00",
+    "SSNR|13461|20261212|GOLD": {
+      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
+      "time": "10:00 PM",
+      "date": "20261212",
+      "cat": "GOLD",
+      "price": "270.00",
       "status": "3"
     },
-    "NFGD|76924|20261207|VIP (1 FOR 2 ADMIT)": {
-      "venue": "Newfangled Miniplex (TWIN SEATED): MG Road",
-      "time": "11:40 AM",
-      "date": "20261207",
-      "cat": "VIP (1 FOR 2 ADMIT)",
-      "price": "700.00",
+    "SSNR|13461|20261212|SILVER": {
+      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
+      "time": "10:00 PM",
+      "date": "20261212",
+      "cat": "SILVER",
+      "price": "200.00",
+      "status": "3"
+    },
+    "SSNR|13461|20261212|LOUNGER": {
+      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
+      "time": "10:00 PM",
+      "date": "20261212",
+      "cat": "LOUNGER",
+      "price": "200.00",
       "status": "3"
     }
   },
   "dates": {
-    "20261207": "BOOKABLE",
-    "20261208": "AVAILABLE",
-    "20261209": "AVAILABLE",
-    "20261210": "AVAILABLE",
-    "20261211": "NOT_OPEN",
-    "20261212": "NOT_OPEN",
-    "20261213": "NOT_OPEN"
+    "20261212": "BOOKABLE",
+    "20261213": "AVAILABLE",
+    "20261214": "AVAILABLE",
+    "20261215": "AVAILABLE",
+    "20261216": "AVAILABLE",
+    "20261217": "NOT_OPEN",
+    "20261218": "NOT_OPEN"
   }
 }
