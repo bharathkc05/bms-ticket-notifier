@@ -1,133 +1,93 @@
 {
   "shows": {
-    "CEHR|33688|20261212|GOLD": {
+    "CEHR|33779|20261214|GOLD": {
       "venue": "Cinephile HSR Layout: PNR Felicity Mall Haralur Rd",
-      "time": "06:50 PM",
-      "date": "20261212",
+      "time": "11:15 AM",
+      "date": "20261214",
       "cat": "GOLD",
-      "price": "250.00",
-      "status": "2"
+      "price": "200.00",
+      "status": "3"
     },
-    "GPGM|110204|20261212|SOFA": {
+    "CEHR|33775|20261214|GOLD": {
+      "venue": "Cinephile HSR Layout: PNR Felicity Mall Haralur Rd",
+      "time": "02:40 PM",
+      "date": "20261214",
+      "cat": "GOLD",
+      "price": "200.00",
+      "status": "3"
+    },
+    "CEHR|33781|20261214|GOLD": {
+      "venue": "Cinephile HSR Layout: PNR Felicity Mall Haralur Rd",
+      "time": "08:45 PM",
+      "date": "20261214",
+      "cat": "GOLD",
+      "price": "236.00",
+      "status": "3"
+    },
+    "GPGM|110260|20261214|SOFA": {
       "venue": "Gopalan Grand Mall: Old Madras Road",
-      "time": "03:45 PM",
-      "date": "20261212",
+      "time": "12:15 PM",
+      "date": "20261214",
       "cat": "SOFA",
-      "price": "400.00",
-      "status": "1"
+      "price": "310.00",
+      "status": "3"
     },
-    "GPGM|110204|20261212|GOLD": {
+    "GPGM|110260|20261214|GOLD": {
       "venue": "Gopalan Grand Mall: Old Madras Road",
-      "time": "03:45 PM",
-      "date": "20261212",
+      "time": "12:15 PM",
+      "date": "20261214",
       "cat": "GOLD",
-      "price": "350.00",
+      "price": "260.00",
       "status": "3"
     },
-    "GPBR|98207|20261212|GOLD": {
-      "venue": "Gopalan Cinemas: Bannerghatta Road",
-      "time": "06:45 PM",
-      "date": "20261212",
-      "cat": "GOLD",
-      "price": "250.00",
-      "status": "2"
-    },
-    "GPBR|98207|20261212|SOFA": {
-      "venue": "Gopalan Cinemas: Bannerghatta Road",
-      "time": "06:45 PM",
-      "date": "20261212",
+    "GPGM|110251|20261214|SOFA": {
+      "venue": "Gopalan Grand Mall: Old Madras Road",
+      "time": "03:30 PM",
+      "date": "20261214",
       "cat": "SOFA",
-      "price": "350.00",
-      "status": "1"
-    },
-    "GPBR|98222|20261212|GOLD": {
-      "venue": "Gopalan Cinemas: Bannerghatta Road",
-      "time": "10:15 PM",
-      "date": "20261212",
-      "cat": "GOLD",
-      "price": "250.00",
+      "price": "310.00",
       "status": "3"
     },
-    "GPBR|98222|20261212|SOFA": {
+    "GPGM|110251|20261214|GOLD": {
+      "venue": "Gopalan Grand Mall: Old Madras Road",
+      "time": "03:30 PM",
+      "date": "20261214",
+      "cat": "GOLD",
+      "price": "260.00",
+      "status": "3"
+    },
+    "GPBR|98235|20261214|GOLD": {
       "venue": "Gopalan Cinemas: Bannerghatta Road",
-      "time": "10:15 PM",
-      "date": "20261212",
+      "time": "06:15 PM",
+      "date": "20261214",
+      "cat": "GOLD",
+      "price": "220.00",
+      "status": "3"
+    },
+    "GPBR|98235|20261214|SOFA": {
+      "venue": "Gopalan Cinemas: Bannerghatta Road",
+      "time": "06:15 PM",
+      "date": "20261214",
       "cat": "SOFA",
-      "price": "350.00",
-      "status": "1"
-    },
-    "SSNR|13460|20261212|GOLD RECLINER": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "06:15 PM",
-      "date": "20261212",
-      "cat": "GOLD RECLINER",
-      "price": "450.00",
+      "price": "320.00",
       "status": "3"
     },
-    "SSNR|13460|20261212|GOLD": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "06:15 PM",
-      "date": "20261212",
-      "cat": "GOLD",
-      "price": "270.00",
-      "status": "3"
-    },
-    "SSNR|13460|20261212|SILVER": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "06:15 PM",
-      "date": "20261212",
-      "cat": "SILVER",
-      "price": "200.00",
-      "status": "3"
-    },
-    "SSNR|13460|20261212|LOUNGER": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "06:15 PM",
-      "date": "20261212",
-      "cat": "LOUNGER",
-      "price": "200.00",
-      "status": "3"
-    },
-    "SSNR|13461|20261212|GOLD RECLINER": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "10:00 PM",
-      "date": "20261212",
-      "cat": "GOLD RECLINER",
-      "price": "450.00",
-      "status": "3"
-    },
-    "SSNR|13461|20261212|GOLD": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "10:00 PM",
-      "date": "20261212",
-      "cat": "GOLD",
-      "price": "270.00",
-      "status": "3"
-    },
-    "SSNR|13461|20261212|SILVER": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "10:00 PM",
-      "date": "20261212",
-      "cat": "SILVER",
-      "price": "200.00",
-      "status": "3"
-    },
-    "SSNR|13461|20261212|LOUNGER": {
-      "venue": "Swagath ShankarNag (ONYX) LED Cinema: MG Road",
-      "time": "10:00 PM",
-      "date": "20261212",
-      "cat": "LOUNGER",
-      "price": "200.00",
+    "NFGD|78120|20261214|VIP (1 FOR 2 ADMIT)": {
+      "venue": "Newfangled Miniplex (TWIN SEATED): MG Road",
+      "time": "11:40 AM",
+      "date": "20261214",
+      "cat": "VIP (1 FOR 2 ADMIT)",
+      "price": "700.00",
       "status": "3"
     }
   },
   "dates": {
-    "20261212": "BOOKABLE",
-    "20261213": "AVAILABLE",
-    "20261214": "AVAILABLE",
+    "20261214": "BOOKABLE",
     "20261215": "AVAILABLE",
     "20261216": "AVAILABLE",
     "20261217": "NOT_OPEN",
-    "20261218": "NOT_OPEN"
+    "20261218": "NOT_OPEN",
+    "20261219": "NOT_OPEN",
+    "20261220": "NOT_OPEN"
   }
 }
