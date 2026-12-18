@@ -125,7 +125,7 @@
       "time": "11:50 AM",
       "date": "20261218",
       "cat": "PRIME PLUS ROWS",
-      "price": "300.00",
+      "price": "320.00",
       "status": "3"
     },
     "PBMM|39998|20261218|PRIME ROWS": {
@@ -158,7 +158,7 @@
       "date": "20261218",
       "cat": "GOLD PRIME",
       "price": "900.00",
-      "status": "3"
+      "status": "2"
     },
     "PVWW|46237|20261218|GOLD": {
       "venue": "PVR: VR Bengaluru, Whitefield Road",
@@ -278,38 +278,6 @@
       "date": "20261218",
       "cat": "VIP PREMIUM",
       "price": "550.00",
-      "status": "3"
-    },
-    "AMNH|3582|20261218|RECLINER ROWS": {
-      "venue": "INOX: Arcadia, Brigade Utopia, Bengaluru",
-      "time": "10:15 PM",
-      "date": "20261218",
-      "cat": "RECLINER ROWS",
-      "price": "610.00",
-      "status": "2"
-    },
-    "AMNH|3582|20261218|PRIME ROWS": {
-      "venue": "INOX: Arcadia, Brigade Utopia, Bengaluru",
-      "time": "10:15 PM",
-      "date": "20261218",
-      "cat": "PRIME ROWS",
-      "price": "280.00",
-      "status": "3"
-    },
-    "AMNH|3582|20261218|CLASSIC PLUS ROWS": {
-      "venue": "INOX: Arcadia, Brigade Utopia, Bengaluru",
-      "time": "10:15 PM",
-      "date": "20261218",
-      "cat": "CLASSIC PLUS ROWS",
-      "price": "240.00",
-      "status": "3"
-    },
-    "AMNH|3582|20261218|CLASSIC ROWS": {
-      "venue": "INOX: Arcadia, Brigade Utopia, Bengaluru",
-      "time": "10:15 PM",
-      "date": "20261218",
-      "cat": "CLASSIC ROWS",
-      "price": "220.00",
       "status": "3"
     },
     "NFGD|79221|20261218|VIP (1 FOR 2 ADMIT)": {
